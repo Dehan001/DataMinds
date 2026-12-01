@@ -25,7 +25,7 @@ annotations can contain mistakes, so their quality affects the experiment.
 
 ## 2. Turn the answers into a target vector
 
-The helper has a fixed list of 30 labels. For every post it creates 30
+The helper has a fixed list of 31 labels. For every post it creates 30
 positions. A position is `1` if its tag is present and `0` otherwise.
 
 | A small slice of the 30 positions | family conflict | family | anxiety | advice seeking | grief |
@@ -112,7 +112,7 @@ predict a label when its sigmoid score is at least **0.5**.
 | grief | -1.2 | 0.231 | absent |
 
 The scores do not have to sum to 1. Each label has its own yes/no decision.
-Softmax would instead make these 30 tags compete for a fixed total,
+Softmax would instead make these 31 tags compete for a fixed total,
 which does not match the independent decisions used in this experiment.
 A sigmoid score of 0.8 is not a verified claim of 80% reliability;
 calibration would need its own evaluation.
@@ -121,7 +121,7 @@ calibration would need its own evaluation.
 
 The **loss function** measures how far the prediction is from the reference
 answer. This notebook uses binary cross-entropy with logits, applied across
-all 30 tags. For a positive label, predicting 0.2 is penalized more than
+all 31 tags. For a positive label, predicting 0.2 is penalized more than
 predicting 0.8. For an absent label, a high score is penalized instead.
 
 Backpropagation calculates gradients: how the loss changes when the model's
@@ -159,7 +159,7 @@ train on it. These are **out-of-fold predictions**.
 
 ![Five development folds rotate between training and validation; a separate test partition remains outside the rotation.](figures/five_fold_evaluation.png)
 
-The splitter tries to balance the 30 tags plus TBe/PBu-group indicators.
+The splitter tries to balance the 31 tags plus TBe/PBu-group indicators.
 Rare labels may still be absent from individual folds. Balancing those
 metadata values does not give them to the classifier as input features.
 
@@ -214,3 +214,6 @@ encoders differ. The experiment must determine which works best here.
 - [Hugging Face BERT implementation](https://huggingface.co/docs/transformers/model_doc/bert)
 - [scikit-learn F1 definition and averaging](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html)
 - [scikit-learn classification metrics](https://scikit-learn.org/stable/modules/model_evaluation.html)
+
+
+The completed run in section 06 used 30 outputs and ten epochs. Its external helper omitted the unobserved responses::other target; the master taxonomy continues to declare 31 tags. Original run output is preserved and separately identified from local prediction verification.

@@ -1,0 +1,13 @@
+model,partition,n_posts,metrics_verified,reference_labels_verified,passed
+LogisticRegression,test,1057,16,True,True
+LogisticRegression,development_oof,2462,16,True,True
+SGDLogistic,test,1057,16,True,True
+SGDLogistic,development_oof,2462,16,True,True
+XGBoost,test,1057,16,True,True
+XGBoost,development_oof,2462,16,True,True
+LinearSVM,test,1057,16,True,True
+LinearSVM,development_oof,2462,16,True,True
+RandomForest,test,1057,16,True,True
+RandomForest,development_oof,2462,16,True,True
+MultinomialNB,test,1057,16,True,True
+MultinomialNB,development_oof,2462,16,True,True

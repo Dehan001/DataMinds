@@ -11,6 +11,7 @@ import sys
 import hashlib
 import json
 import subprocess
+import time
 import numpy as np
 import pandas as pd
 
@@ -93,6 +94,8 @@ def predict_one(client, model_name, text):
         return {"ok": False, "error": "Post exceeds MAX_POST_CHARACTERS; increase the budget deliberately.", "attempts": 0}
     prompt = PROMPT_PREFIX + "\nPOST_JSON:\n" + json.dumps({"text": text}, ensure_ascii=False)
     raw = ""
+    started = time.perf_counter()
+    server_records = []
     for attempt in range(1, FORMAT_RETRIES + 2):
         try:
             # Only post text and fixed label definitions reach the model.
@@ -101,17 +104,21 @@ def predict_one(client, model_name, text):
                 format=SCHEMA, stream=False, keep_alive="5m",
                 options={"temperature": 0.0, "seed": SEED, "num_ctx": NUM_CTX, "num_predict": MAX_NEW_TOKENS},
             )
+            server_records.append({name: getattr(response, name, None) for name in
+                ["total_duration", "load_duration", "prompt_eval_count", "prompt_eval_duration", "eval_count", "eval_duration"]})
             raw = response.message.content or ""
             if getattr(response, "done", True) is False or response.done_reason == "length":
                 raise ValueError("Output hit MAX_NEW_TOKENS.")
             prediction = validate_prediction(raw)
             return {"ok": True, "prediction": prediction, "attempts": attempt,
-                    "prompt_tokens": response.prompt_eval_count, "output_tokens": response.eval_count}
+                    "prompt_tokens": response.prompt_eval_count, "output_tokens": response.eval_count,
+                    "request_wall_seconds": time.perf_counter() - started, "server_attempts": server_records}
         except (ValueError, json.JSONDecodeError) as error:
             last_error = str(error)
             prompt = (PROMPT_PREFIX + "\nReturn strictly valid schema-matching JSON; the last output had a format error."
                       + "\nPOST_JSON:\n" + json.dumps({"text": text}, ensure_ascii=False))
-    return {"ok": False, "error": last_error, "raw_response": raw, "attempts": FORMAT_RETRIES + 1}
+    return {"ok": False, "error": last_error, "raw_response": raw, "attempts": FORMAT_RETRIES + 1,
+            "request_wall_seconds": time.perf_counter() - started, "server_attempts": server_records}
 
 
 def show_gpu_usage(client):
@@ -186,10 +193,13 @@ def main():
                 with cache_file.open("a", encoding="utf-8") as handle:
                     handle.write("\n")
         results = []
+        newly_requested = []
+        pass_started = time.perf_counter()
         for number, row in enumerate(frame.itertuples(index=False), start=1):
             result = cache.get(row.post_id)
             if result is None:
                 result = {"post_id": row.post_id, **predict_one(client, model_name, row.text_clean)}
+                newly_requested.append(result)
                 with cache_file.open("a", encoding="utf-8") as handle:
                     handle.write(json.dumps(result, ensure_ascii=False) + "\n")
                     handle.flush()
@@ -198,6 +208,21 @@ def main():
                 show_gpu_usage(client)
             if number % 50 == 0 or number == len(frame):
                 print(f"{model_name}: {number}/{len(frame)} posts")
+        new_seconds = sum(row.get("request_wall_seconds", 0.0) for row in newly_requested)
+        server_attempts = [attempt for row in newly_requested for attempt in row.get("server_attempts", [])]
+        generated_tokens = sum(a.get("eval_count") or 0 for a in server_attempts)
+        generated_seconds = sum(a.get("eval_duration") or 0 for a in server_attempts) / 1e9
+        save_json(folder / "efficiency.json", {
+            "pass_wall_seconds": time.perf_counter() - pass_started,
+            "posts_requested_this_pass": len(newly_requested),
+            "cached_posts_reused": len(results) - len(newly_requested),
+            "request_wall_seconds_including_retries": new_seconds,
+            "posts_per_request_second": len(newly_requested) / new_seconds if new_seconds else None,
+            "generated_tokens_including_retries": generated_tokens,
+            "server_generation_seconds": generated_seconds,
+            "generation_tokens_per_second": generated_tokens / generated_seconds if generated_seconds else None,
+            "duration_unit_from_server": "nanoseconds converted to seconds",
+        })
         failed = [row for row in results if not row["ok"]]
         save_json(folder / "completion.json", {"n_posts": len(frame), "valid_json": len(frame) - len(failed), "failed": len(failed)})
         if failed:

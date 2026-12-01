@@ -22,17 +22,7 @@ from sklearn.metrics import (
 
 SEED = 42
 DATA_SCHEMA_VERSION = 2
-FIELDS = ["stressors", "relationships", "emotions", "responses"]
-# Fixed vocabulary from the supplied CSV: 10 + 7 + 8 + 5 = 30 binary labels.
-# Never learn the vocabulary by looking at held-out test predictions.
-TAGS = {
-    "stressors": ["family conflict", "breakup or romance", "social isolation",
-                  "financial", "study", "work", "health", "grief", "abuse", "other"],
-    "relationships": ["partner", "family", "friend", "peer", "workplace", "community", "other"],
-    "emotions": ["loneliness", "guilt", "shame", "sadness", "anxiety", "anger", "hopelessness", "other"],
-    "responses": ["advice seeking", "emotional support seeking", "professional help", "withdrawal", "positive coping"],
-}
-LABELS = [f"{field}::{tag}" for field in FIELDS for tag in TAGS[field]]
+from mindminer_codebook import FIELDS, TAGS, LABELS
 DATA_COLUMNS = ["post_id", "orig_row_id", "split", "text_clean", "belong", "burden",
                 "group", "stressors", "relationships", "emotions", "responses"]
 META = ["post_id", "orig_row_id", "split", "belong", "burden", "group"]
@@ -89,7 +79,7 @@ def split_tags(value):
     if pd.isna(value) or not str(value).strip():
         return []
     return sorted(set(re.sub(r"\s+", " ", part.strip().lower())
-                      for part in str(value).split(";") if part.strip()))
+                      for part in str(value).split(";") if part.strip() and part.strip().lower() not in {"not stated", "none", "null", "nan", "n/a", "[]", "{}"}))
 
 
 def _review_flag(value):
@@ -225,7 +215,7 @@ def encode_labels(df):
 
 def make_folds(df, y, n_splits=5, seed=SEED):
     from iterstrat.ml_stratifiers import MultilabelStratifiedKFold
-    # Balance all 30 labels plus TBe/PBu groups. Metadata is used for splitting,
+    # Balance all 31 labels plus TBe/PBu groups. Metadata is used for splitting,
     # never as a predictive feature. Text duplicates were removed above.
     groups = pd.get_dummies(df["group"]).to_numpy(dtype=int)
     stratification_labels = np.column_stack([y, groups])
@@ -273,7 +263,7 @@ def metrics(y_true, y_pred, scores=None):
 
 
 def save_classification_reports(y_true, y_pred, out_dir, print_report=True):
-    """Save sklearn reports for all 30 labels and each of the four fields."""
+    """Save sklearn reports for all 31 labels and each of the four fields."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     for field in ["all_labels"] + FIELDS:

@@ -1,0 +1,4 @@
+model,f1_macro_mean,f1_macro_std,f1_micro_mean,f1_micro_std
+RoBERTa,0.59696,0.010457,0.670923,0.007178
+BERT,0.540553,0.017105,0.612182,0.008375
+DistilBERT,0.527485,0.014253,0.603187,0.00775

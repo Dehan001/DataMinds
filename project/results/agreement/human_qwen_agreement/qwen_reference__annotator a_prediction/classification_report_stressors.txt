@@ -1,0 +1,17 @@
+                    precision    recall  f1-score   support
+
+   family conflict     1.0000    0.9250    0.9610        40
+breakup or romance     1.0000    0.9762    0.9880        42
+  social isolation     1.0000    0.9722    0.9859        72
+         financial     1.0000    0.8571    0.9231        14
+             study     0.9744    1.0000    0.9870        38
+              work     1.0000    1.0000    1.0000        27
+            health     0.9858    0.9858    0.9858       141
+             grief     1.0000    1.0000    1.0000        12
+             abuse     1.0000    0.9583    0.9787        24
+             other     0.0000    0.0000    0.0000         8
+
+         micro avg     0.9925    0.9545    0.9732       418
+         macro avg     0.8960    0.8675    0.8810       418
+      weighted avg     0.9737    0.9545    0.9637       418
+       samples avg     0.7792    0.7675    0.7715       418

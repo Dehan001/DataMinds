@@ -1,0 +1,11 @@
+rater,worksheet,rows,shared_ids,a_only_ids,b_only_ids
+Annotator A,Pial_step1,300.0,,,
+Annotator B,Farhan_step1,300.0,,,
+Annotator C,Nasif_step1,300.0,,,
+Qwen,ground_truth,3522.0,,,
+Annotator A / Annotator B,,,300.0,0.0,0.0
+Annotator A / Annotator C,,,300.0,0.0,0.0
+Annotator A / Qwen,,,300.0,0.0,3222.0
+Annotator B / Annotator C,,,300.0,0.0,0.0
+Annotator B / Qwen,,,300.0,0.0,3222.0
+Annotator C / Qwen,,,300.0,0.0,3222.0

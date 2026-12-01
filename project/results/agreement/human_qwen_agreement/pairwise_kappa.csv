@@ -1,0 +1,205 @@
+annotator_a,annotator_b,field,label,n_posts,cohen_kappa,agreement_pct,a_positive_n,b_positive_n
+Annotator A,Annotator B,belong,present,300,1.0,100.0,,
+Annotator A,Annotator B,burden,present,300,1.0,100.0,,
+Annotator A,Annotator B,group,category,300,1.0,100.0,,
+Annotator A,Annotator B,stressors,family conflict,300,0.8957298907646475,97.66666666666667,37.0,40.0
+Annotator A,Annotator B,stressors,breakup or romance,300,0.8461064943059403,96.66666666666667,41.0,33.0
+Annotator A,Annotator B,stressors,social isolation,300,0.8306148055207024,94.0,70.0,68.0
+Annotator A,Annotator B,stressors,financial,300,0.7288503253796087,98.33333333333333,12.0,7.0
+Annotator A,Annotator B,stressors,study,300,0.895709177592372,97.66666666666667,39.0,38.0
+Annotator A,Annotator B,stressors,work,300,0.8778998778998778,98.0,27.0,27.0
+Annotator A,Annotator B,stressors,health,300,0.8391636509851227,92.0,141.0,137.0
+Annotator A,Annotator B,stressors,grief,300,0.6575342465753422,98.0,12.0,6.0
+Annotator A,Annotator B,stressors,abuse,300,0.7759103641456587,97.33333333333334,23.0,15.0
+Annotator A,Annotator B,stressors,other,300,,100.0,0.0,0.0
+Annotator A,Annotator B,relationships,partner,300,0.9255065554231225,98.33333333333333,38.0,39.0
+Annotator A,Annotator B,relationships,family,300,0.950399559107192,98.0,85.0,83.0
+Annotator A,Annotator B,relationships,friend,300,0.956088992974239,98.66666666666667,56.0,56.0
+Annotator A,Annotator B,relationships,peer,300,0.818548387096774,99.0,7.0,10.0
+Annotator A,Annotator B,relationships,workplace,300,0.8300283286118971,99.33333333333333,5.0,7.0
+Annotator A,Annotator B,relationships,community,300,0.3902439024390255,97.0,3.0,12.0
+Annotator A,Annotator B,relationships,other,300,,100.0,0.0,0.0
+Annotator A,Annotator B,emotions,loneliness,300,0.9154044473090558,97.66666666666667,53.0,46.0
+Annotator A,Annotator B,emotions,guilt,300,0.681818181818182,93.0,30.0,45.0
+Annotator A,Annotator B,emotions,shame,300,0.8479569211276529,94.66666666666667,65.0,71.0
+Annotator A,Annotator B,emotions,sadness,300,0.8818611414031261,95.66666666666667,76.0,69.0
+Annotator A,Annotator B,emotions,anxiety,300,0.8374738797306711,95.33333333333334,47.0,57.0
+Annotator A,Annotator B,emotions,anger,300,0.7758405977584061,92.0,58.0,80.0
+Annotator A,Annotator B,emotions,hopelessness,300,0.6229829588297392,83.33333333333334,117.0,71.0
+Annotator A,Annotator B,emotions,other,300,,100.0,0.0,0.0
+Annotator A,Annotator B,responses,advice seeking,300,0.7106049290515309,89.66666666666666,83.0,54.0
+Annotator A,Annotator B,responses,emotional support seeking,300,0.5665108372290694,88.66666666666667,37.0,55.0
+Annotator A,Annotator B,responses,professional help,300,0.8737506575486588,97.33333333333334,37.0,35.0
+Annotator A,Annotator B,responses,withdrawal,300,0.5817843866171003,88.0,56.0,48.0
+Annotator A,Annotator B,responses,positive coping,300,0.6509598603839439,94.66666666666667,26.0,24.0
+Annotator A,Annotator B,responses,other,300,,100.0,0.0,0.0
+Annotator A,Annotator C,belong,present,300,1.0,100.0,,
+Annotator A,Annotator C,burden,present,300,1.0,100.0,,
+Annotator A,Annotator C,group,category,300,1.0,100.0,,
+Annotator A,Annotator C,stressors,family conflict,300,0.955312810327706,99.0,37.0,40.0
+Annotator A,Annotator C,stressors,breakup or romance,300,0.9860178970917227,99.66666666666667,41.0,42.0
+Annotator A,Annotator C,stressors,social isolation,300,0.9907292954264525,99.66666666666667,70.0,71.0
+Annotator A,Annotator C,stressors,financial,300,0.9196141479099673,99.33333333333333,12.0,14.0
+Annotator A,Annotator C,stressors,study,300,0.9851013110846247,99.66666666666667,39.0,38.0
+Annotator A,Annotator C,stressors,work,300,1.0,100.0,27.0,27.0
+Annotator A,Annotator C,stressors,health,300,0.9732369864846783,98.66666666666667,141.0,141.0
+Annotator A,Annotator C,stressors,grief,300,1.0,100.0,12.0,12.0
+Annotator A,Annotator C,stressors,abuse,300,0.9769159741458913,99.66666666666667,23.0,24.0
+Annotator A,Annotator C,stressors,other,300,,100.0,0.0,0.0
+Annotator A,Annotator C,relationships,partner,300,0.9851013110846247,99.66666666666667,38.0,39.0
+Annotator A,Annotator C,relationships,family,300,1.0,100.0,85.0,85.0
+Annotator A,Annotator C,relationships,friend,300,0.989097252507632,99.66666666666667,56.0,57.0
+Annotator A,Annotator C,relationships,peer,300,1.0,100.0,7.0,7.0
+Annotator A,Annotator C,relationships,workplace,300,1.0,100.0,5.0,5.0
+Annotator A,Annotator C,relationships,community,300,1.0,100.0,3.0,3.0
+Annotator A,Annotator C,relationships,other,300,,100.0,0.0,0.0
+Annotator A,Annotator C,emotions,loneliness,300,1.0,100.0,53.0,53.0
+Annotator A,Annotator C,emotions,guilt,300,0.9468085106382979,99.0,30.0,33.0
+Annotator A,Annotator C,emotions,shame,300,0.9615754082612873,98.66666666666667,65.0,69.0
+Annotator A,Annotator C,emotions,sadness,300,0.9736811322961749,99.0,76.0,77.0
+Annotator A,Annotator C,emotions,anxiety,300,0.9874937468734368,99.66666666666667,47.0,48.0
+Annotator A,Annotator C,emotions,anger,300,0.967296511627907,99.0,58.0,55.0
+Annotator A,Annotator C,emotions,hopelessness,300,0.9378109452736318,97.0,117.0,126.0
+Annotator A,Annotator C,emotions,other,300,,100.0,0.0,0.0
+Annotator A,Annotator C,responses,advice seeking,300,0.9752910169119262,99.0,83.0,86.0
+Annotator A,Annotator C,responses,emotional support seeking,300,0.9698704429044891,99.33333333333333,37.0,39.0
+Annotator A,Annotator C,responses,professional help,300,0.955312810327706,99.0,37.0,40.0
+Annotator A,Annotator C,responses,withdrawal,300,0.9454862625381595,98.33333333333333,56.0,57.0
+Annotator A,Annotator C,responses,positive coping,300,0.9157776530039305,98.66666666666667,26.0,26.0
+Annotator A,Annotator C,responses,other,300,,100.0,0.0,0.0
+Annotator A,Qwen,belong,present,300,1.0,100.0,,
+Annotator A,Qwen,burden,present,300,1.0,100.0,,
+Annotator A,Qwen,group,category,300,1.0,100.0,,
+Annotator A,Qwen,stressors,family conflict,300,0.955312810327706,99.0,37.0,40.0
+Annotator A,Qwen,stressors,breakup or romance,300,0.9860178970917227,99.66666666666667,41.0,42.0
+Annotator A,Qwen,stressors,social isolation,300,0.9815498154981549,99.33333333333333,70.0,72.0
+Annotator A,Qwen,stressors,financial,300,0.9196141479099673,99.33333333333333,12.0,14.0
+Annotator A,Qwen,stressors,study,300,0.9851013110846247,99.66666666666667,39.0,38.0
+Annotator A,Qwen,stressors,work,300,1.0,100.0,27.0,27.0
+Annotator A,Qwen,stressors,health,300,0.9732369864846783,98.66666666666667,141.0,141.0
+Annotator A,Qwen,stressors,grief,300,1.0,100.0,12.0,12.0
+Annotator A,Qwen,stressors,abuse,300,0.9769159741458913,99.66666666666667,23.0,24.0
+Annotator A,Qwen,stressors,other,300,0.0,97.33333333333334,0.0,8.0
+Annotator A,Qwen,relationships,partner,300,0.9851013110846247,99.66666666666667,38.0,39.0
+Annotator A,Qwen,relationships,family,300,1.0,100.0,85.0,85.0
+Annotator A,Qwen,relationships,friend,300,0.989097252507632,99.66666666666667,56.0,57.0
+Annotator A,Qwen,relationships,peer,300,1.0,100.0,7.0,7.0
+Annotator A,Qwen,relationships,workplace,300,1.0,100.0,5.0,5.0
+Annotator A,Qwen,relationships,community,300,1.0,100.0,3.0,3.0
+Annotator A,Qwen,relationships,other,300,0.0,81.33333333333333,0.0,56.0
+Annotator A,Qwen,emotions,loneliness,300,1.0,100.0,53.0,53.0
+Annotator A,Qwen,emotions,guilt,300,0.9629629629629627,99.33333333333333,30.0,30.0
+Annotator A,Qwen,emotions,shame,300,0.970039946737683,99.0,65.0,62.0
+Annotator A,Qwen,emotions,sadness,300,0.9647556390977444,98.66666666666667,76.0,76.0
+Annotator A,Qwen,emotions,anxiety,300,0.9874937468734368,99.66666666666667,47.0,48.0
+Annotator A,Qwen,emotions,anger,300,0.9561018437225638,98.66666666666667,58.0,54.0
+Annotator A,Qwen,emotions,hopelessness,300,0.9446366782006922,97.33333333333334,117.0,125.0
+Annotator A,Qwen,emotions,other,300,0.0,94.0,0.0,18.0
+Annotator A,Qwen,responses,advice seeking,300,0.9671754472345315,98.66666666666667,83.0,87.0
+Annotator A,Qwen,responses,emotional support seeking,300,0.9542868752539617,99.0,37.0,38.0
+Annotator A,Qwen,responses,professional help,300,0.955312810327706,99.0,37.0,40.0
+Annotator A,Qwen,responses,withdrawal,300,0.9668386145910095,99.0,56.0,55.0
+Annotator A,Qwen,responses,positive coping,300,0.9333530805687204,99.0,26.0,23.0
+Annotator A,Qwen,responses,other,300,,100.0,0.0,0.0
+Annotator B,Annotator C,belong,present,300,1.0,100.0,,
+Annotator B,Annotator C,burden,present,300,1.0,100.0,,
+Annotator B,Annotator C,group,category,300,1.0,100.0,,
+Annotator B,Annotator C,stressors,family conflict,300,0.8557692307692307,96.66666666666667,40.0,40.0
+Annotator B,Annotator C,stressors,breakup or romance,300,0.8631386861313868,97.0,33.0,42.0
+Annotator B,Annotator C,stressors,social isolation,300,0.8408438397203845,94.33333333333334,68.0,71.0
+Annotator B,Annotator C,stressors,financial,300,0.6559633027522933,97.66666666666667,7.0,14.0
+Annotator B,Annotator C,stressors,study,300,0.8794696665327444,97.33333333333334,38.0,38.0
+Annotator B,Annotator C,stressors,work,300,0.8778998778998778,98.0,27.0,27.0
+Annotator B,Annotator C,stressors,health,300,0.8391636509851227,92.0,137.0,141.0
+Annotator B,Annotator C,stressors,grief,300,0.6575342465753422,98.0,6.0,12.0
+Annotator B,Annotator C,stressors,abuse,300,0.7540983606557374,97.0,15.0,24.0
+Annotator B,Annotator C,stressors,other,300,,100.0,0.0,0.0
+Annotator B,Annotator C,relationships,partner,300,0.9115826702033598,98.0,39.0,39.0
+Annotator B,Annotator C,relationships,family,300,0.950399559107192,98.0,83.0,85.0
+Annotator B,Annotator C,relationships,friend,300,0.9454862625381595,98.33333333333333,56.0,57.0
+Annotator B,Annotator C,relationships,peer,300,0.818548387096774,99.0,10.0,7.0
+Annotator B,Annotator C,relationships,workplace,300,0.8300283286118971,99.33333333333333,7.0,5.0
+Annotator B,Annotator C,relationships,community,300,0.3902439024390255,97.0,12.0,3.0
+Annotator B,Annotator C,relationships,other,300,,100.0,0.0,0.0
+Annotator B,Annotator C,emotions,loneliness,300,0.9154044473090558,97.66666666666667,46.0,53.0
+Annotator B,Annotator C,emotions,guilt,300,0.6769456681350955,92.66666666666666,45.0,33.0
+Annotator B,Annotator C,emotions,shame,300,0.8323085522638344,94.0,71.0,69.0
+Annotator B,Annotator C,emotions,sadness,300,0.8733948272743716,95.33333333333334,69.0,77.0
+Annotator B,Annotator C,emotions,anxiety,300,0.8271092669432917,95.0,57.0,48.0
+Annotator B,Annotator C,emotions,anger,300,0.744479495268139,91.0,80.0,55.0
+Annotator B,Annotator C,emotions,hopelessness,300,0.5850320326150263,81.0,71.0,126.0
+Annotator B,Annotator C,emotions,other,300,,100.0,0.0,0.0
+Annotator B,Annotator C,responses,advice seeking,300,0.706529713866471,89.33333333333333,54.0,86.0
+Annotator B,Annotator C,responses,emotional support seeking,300,0.573400250941029,88.66666666666667,55.0,39.0
+Annotator B,Annotator C,responses,professional help,300,0.8324873096446702,96.33333333333334,35.0,40.0
+Annotator B,Annotator C,responses,withdrawal,300,0.5274319963116643,86.33333333333333,48.0,57.0
+Annotator B,Annotator C,responses,positive coping,300,0.6073298429319367,94.0,24.0,26.0
+Annotator B,Annotator C,responses,other,300,,100.0,0.0,0.0
+Annotator B,Qwen,belong,present,300,1.0,100.0,,
+Annotator B,Qwen,burden,present,300,1.0,100.0,,
+Annotator B,Qwen,group,category,300,1.0,100.0,,
+Annotator B,Qwen,stressors,family conflict,300,0.8557692307692307,96.66666666666667,40.0,40.0
+Annotator B,Qwen,stressors,breakup or romance,300,0.8631386861313868,97.0,33.0,42.0
+Annotator B,Qwen,stressors,social isolation,300,0.8323397913561846,94.0,68.0,72.0
+Annotator B,Qwen,stressors,financial,300,0.6559633027522933,97.66666666666667,7.0,14.0
+Annotator B,Qwen,stressors,study,300,0.8794696665327444,97.33333333333334,38.0,38.0
+Annotator B,Qwen,stressors,work,300,0.8778998778998778,98.0,27.0,27.0
+Annotator B,Qwen,stressors,health,300,0.8391636509851227,92.0,137.0,141.0
+Annotator B,Qwen,stressors,grief,300,0.6575342465753422,98.0,6.0,12.0
+Annotator B,Qwen,stressors,abuse,300,0.7540983606557374,97.0,15.0,24.0
+Annotator B,Qwen,stressors,other,300,0.0,97.33333333333334,0.0,8.0
+Annotator B,Qwen,relationships,partner,300,0.9115826702033598,98.0,39.0,39.0
+Annotator B,Qwen,relationships,family,300,0.950399559107192,98.0,83.0,85.0
+Annotator B,Qwen,relationships,friend,300,0.9454862625381595,98.33333333333333,56.0,57.0
+Annotator B,Qwen,relationships,peer,300,0.818548387096774,99.0,10.0,7.0
+Annotator B,Qwen,relationships,workplace,300,0.8300283286118971,99.33333333333333,7.0,5.0
+Annotator B,Qwen,relationships,community,300,0.3902439024390255,97.0,12.0,3.0
+Annotator B,Qwen,relationships,other,300,0.0,81.33333333333333,0.0,56.0
+Annotator B,Qwen,emotions,loneliness,300,0.9154044473090558,97.66666666666667,46.0,53.0
+Annotator B,Qwen,emotions,guilt,300,0.6515151515151515,92.33333333333333,45.0,30.0
+Annotator B,Qwen,emotions,shame,300,0.8166966812451761,93.66666666666667,71.0,62.0
+Annotator B,Qwen,emotions,sadness,300,0.8636859323882223,95.0,69.0,76.0
+Annotator B,Qwen,emotions,anxiety,300,0.8271092669432917,95.0,57.0,48.0
+Annotator B,Qwen,emotions,anger,300,0.7338403041825093,90.66666666666666,80.0,54.0
+Annotator B,Qwen,emotions,hopelessness,300,0.5761266747868453,80.66666666666666,71.0,125.0
+Annotator B,Qwen,emotions,other,300,0.0,94.0,0.0,18.0
+Annotator B,Qwen,responses,advice seeking,300,0.6991247264770242,89.0,54.0,87.0
+Annotator B,Qwen,responses,emotional support seeking,300,0.557335581787521,88.33333333333333,55.0,38.0
+Annotator B,Qwen,responses,professional help,300,0.8324873096446702,96.33333333333334,35.0,40.0
+Annotator B,Qwen,responses,withdrawal,300,0.5433255269320844,87.0,48.0,55.0
+Annotator B,Qwen,responses,positive coping,300,0.6537396121883653,95.0,24.0,23.0
+Annotator B,Qwen,responses,other,300,,100.0,0.0,0.0
+Annotator C,Qwen,belong,present,300,1.0,100.0,,
+Annotator C,Qwen,burden,present,300,1.0,100.0,,
+Annotator C,Qwen,group,category,300,1.0,100.0,,
+Annotator C,Qwen,stressors,family conflict,300,1.0,100.0,40.0,40.0
+Annotator C,Qwen,stressors,breakup or romance,300,1.0,100.0,42.0,42.0
+Annotator C,Qwen,stressors,social isolation,300,0.9908189496878443,99.66666666666667,71.0,72.0
+Annotator C,Qwen,stressors,financial,300,1.0,100.0,14.0,14.0
+Annotator C,Qwen,stressors,study,300,1.0,100.0,38.0,38.0
+Annotator C,Qwen,stressors,work,300,1.0,100.0,27.0,27.0
+Annotator C,Qwen,stressors,health,300,1.0,100.0,141.0,141.0
+Annotator C,Qwen,stressors,grief,300,1.0,100.0,12.0,12.0
+Annotator C,Qwen,stressors,abuse,300,1.0,100.0,24.0,24.0
+Annotator C,Qwen,stressors,other,300,0.0,97.33333333333334,0.0,8.0
+Annotator C,Qwen,relationships,partner,300,1.0,100.0,39.0,39.0
+Annotator C,Qwen,relationships,family,300,1.0,100.0,85.0,85.0
+Annotator C,Qwen,relationships,friend,300,1.0,100.0,57.0,57.0
+Annotator C,Qwen,relationships,peer,300,1.0,100.0,7.0,7.0
+Annotator C,Qwen,relationships,workplace,300,1.0,100.0,5.0,5.0
+Annotator C,Qwen,relationships,community,300,1.0,100.0,3.0,3.0
+Annotator C,Qwen,relationships,other,300,0.0,81.33333333333333,0.0,56.0
+Annotator C,Qwen,emotions,loneliness,300,1.0,100.0,53.0,53.0
+Annotator C,Qwen,emotions,guilt,300,0.9468085106382979,99.0,33.0,30.0
+Annotator C,Qwen,emotions,shame,300,0.9316939890710383,97.66666666666667,69.0,62.0
+Annotator C,Qwen,emotions,sadness,300,0.9912270440987251,99.66666666666667,77.0,76.0
+Annotator C,Qwen,emotions,anxiety,300,1.0,100.0,48.0,48.0
+Annotator C,Qwen,emotions,anger,300,0.9887892376681615,99.66666666666667,55.0,54.0
+Annotator C,Qwen,emotions,hopelessness,300,0.9931506849315069,99.66666666666667,126.0,125.0
+Annotator C,Qwen,emotions,other,300,0.0,94.0,0.0,18.0
+Annotator C,Qwen,responses,advice seeking,300,0.9918778427550359,99.66666666666667,86.0,87.0
+Annotator C,Qwen,responses,emotional support seeking,300,0.9851013110846247,99.66666666666667,39.0,38.0
+Annotator C,Qwen,responses,professional help,300,1.0,100.0,40.0,40.0
+Annotator C,Qwen,responses,withdrawal,300,0.9780461031833149,99.33333333333333,57.0,55.0
+Annotator C,Qwen,responses,positive coping,300,0.9333530805687204,99.0,26.0,23.0
+Annotator C,Qwen,responses,other,300,,100.0,0.0,0.0

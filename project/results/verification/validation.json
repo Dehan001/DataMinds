@@ -1,0 +1,18 @@
+{
+  "latest_selected_source_notebooks_retained": true,
+  "original_model_execution_counts_and_output_counts_retained": true,
+  "primary_models": 9,
+  "primary_targets": 30,
+  "transformer_epochs": 10,
+  "transformer_completed_fits": 18,
+  "transformer_epoch_logs": 180,
+  "primary_scores_preserve_six_decimal_source_precision": true,
+  "historical_prediction_tables_independently_verified": 12,
+  "notebook_07_rerun_passed": true,
+  "python_source_hashes_match_pdf_manifest": true,
+  "pdf_text_within_page_bounds": true,
+  "pdf_pages": {
+    "MindMiner_Documented_Code.pdf": 249,
+    "Framework_Results_and_Inferences.pdf": 8
+  }
+}

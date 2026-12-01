@@ -1,0 +1,15 @@
+              precision    recall  f1-score   support
+
+  loneliness     1.0000    1.0000    1.0000        53
+       guilt     1.0000    0.9091    0.9524        33
+       shame     1.0000    0.8986    0.9466        69
+     sadness     1.0000    0.9870    0.9935        77
+     anxiety     1.0000    1.0000    1.0000        48
+       anger     1.0000    0.9818    0.9908        55
+hopelessness     1.0000    0.9921    0.9960       126
+       other     0.0000    0.0000    0.0000         0
+
+   micro avg     0.9614    0.9718    0.9666       461
+   macro avg     0.8750    0.8461    0.8599       461
+weighted avg     1.0000    0.9718    0.9853       461
+ samples avg     0.7750    0.7844    0.7752       461

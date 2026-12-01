@@ -1,0 +1,4 @@
+# Install the appropriate PyTorch build first.
+-r requirements.txt
+transformers
+safetensors

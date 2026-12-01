@@ -1,0 +1,31 @@
+label,precision,recall,f1,support
+stressors::family conflict,0.0,0.0,0.0,126
+stressors::breakup or romance,0.0,0.0,0.0,149
+stressors::social isolation,1.0,0.003,0.0061,328
+stressors::financial,0.0,0.0,0.0,92
+stressors::study,0.0,0.0,0.0,117
+stressors::work,0.0,0.0,0.0,131
+stressors::health,0.7026,0.734,0.7179,515
+stressors::grief,0.0,0.0,0.0,37
+stressors::abuse,0.0,0.0,0.0,74
+stressors::other,0.0,0.0,0.0,22
+relationships::partner,0.0,0.0,0.0,137
+relationships::family,0.0,0.0,0.0,266
+relationships::friend,0.0,0.0,0.0,203
+relationships::peer,0.0,0.0,0.0,25
+relationships::workplace,0.0,0.0,0.0,43
+relationships::community,0.0,0.0,0.0,9
+relationships::other,0.0,0.0,0.0,199
+emotions::loneliness,0.0,0.0,0.0,228
+emotions::guilt,0.0,0.0,0.0,84
+emotions::shame,0.0,0.0,0.0,219
+emotions::sadness,0.0,0.0,0.0,281
+emotions::anxiety,0.0,0.0,0.0,201
+emotions::anger,0.0,0.0,0.0,138
+emotions::hopelessness,0.7775,0.5906,0.6713,491
+emotions::other,0.0,0.0,0.0,67
+responses::advice seeking,0.0,0.0,0.0,265
+responses::emotional support seeking,0.0,0.0,0.0,147
+responses::professional help,0.0,0.0,0.0,154
+responses::withdrawal,0.0,0.0,0.0,213
+responses::positive coping,0.0,0.0,0.0,60

@@ -1,10 +1,10 @@
 metric,value
 Source worksheet,ground_truth
-Codebook version,MINDMINER Master Annotation Final Version codebook
+Codebook version,MINDMINER Master Annotation Codebook v2.0
 Rows in source,3522
 Unique posts in analysis,3519
 Repeated texts removed,3
-Review metadata used for filtering,False
+Source rows historically flagged for review,508
 Excluded review flagged,False
 Codebook-defined tags,31
 Observed tags,30

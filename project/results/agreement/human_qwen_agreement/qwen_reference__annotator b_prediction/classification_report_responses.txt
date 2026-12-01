@@ -1,0 +1,13 @@
+                           precision    recall  f1-score   support
+
+           advice seeking     1.0000    0.6207    0.7660        87
+emotional support seeking     0.5273    0.7632    0.6237        38
+        professional help     0.9143    0.8000    0.8533        40
+               withdrawal     0.6667    0.5818    0.6214        55
+          positive coping     0.6667    0.6957    0.6809        23
+                    other     0.0000    0.0000    0.0000         0
+
+                micro avg     0.7546    0.6708    0.7102       243
+                macro avg     0.6291    0.5769    0.5909       243
+             weighted avg     0.8050    0.6708    0.7173       243
+              samples avg     0.3750    0.3650    0.3634       243

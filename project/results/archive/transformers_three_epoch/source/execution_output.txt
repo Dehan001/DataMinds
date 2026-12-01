@@ -1,0 +1,854 @@
+Helper loaded: /content/mindminer_utils.py
+
+Device: cuda
+GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition
+Total VRAM (GiB): 94.97
+Mixed precision: torch.bfloat16
+
+Posts: 3519 | development (train + val): 2462 | untouched test: 1057
+Targets: 30 | duplicate copies removed: 3
+Review/validation columns absent: using the supplied 11-column export.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+config.json:   0%|          | 0.00/570 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/48.0 [00:00<?, ?B/s]
+vocab.txt:   0%|          | 0.00/232k [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/466k [00:00<?, ?B/s]
+BERT: 0/2462 development posts exceed 512 tokens.
+
+BERT | fold 1/5
+
+model.safetensors: reconstructing file:   0%|          |  0.00B /  440MB            
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+[transformers] BertForSequenceClassification LOAD REPORT from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0153
+PyTorch VRAM allocated: 1.30 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 81 %, 3481 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.9131
+PyTorch VRAM allocated: 1.30 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 80 %, 3485 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8547
+PyTorch VRAM allocated: 1.30 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 79 %, 3485 MiB, 97887 MiB
+Validation macro F1: 0.366
+
+BERT | fold 2/5
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+[transformers] BertForSequenceClassification LOAD REPORT from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0296
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 79 %, 3467 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.9258
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.56 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 80 %, 3467 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8465
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.56 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 80 %, 3545 MiB, 97887 MiB
+Validation macro F1: 0.430
+
+BERT | fold 3/5
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+[transformers] BertForSequenceClassification LOAD REPORT from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0071
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 76 %, 3475 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8855
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 3475 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8165
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 80 %, 3475 MiB, 97887 MiB
+Validation macro F1: 0.396
+
+BERT | fold 4/5
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+[transformers] BertForSequenceClassification LOAD REPORT from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0075
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 77 %, 3463 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8827
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 77 %, 3463 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8185
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 72 %, 3465 MiB, 97887 MiB
+Validation macro F1: 0.410
+
+BERT | fold 5/5
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+[transformers] BertForSequenceClassification LOAD REPORT from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0238
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.56 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 78 %, 3463 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.9142
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.56 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 78 %, 3463 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8345
+PyTorch VRAM allocated: 1.29 GiB; peak: 2.56 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 78 %, 3463 MiB, 97887 MiB
+Validation macro F1: 0.429
+
+Classification report — results/transformers/BERT/development_oof
+                                      precision    recall  f1-score   support
+
+          stressors::family conflict     0.3310    0.8785    0.4808       321
+       stressors::breakup or romance     0.3349    0.8511    0.4807       329
+         stressors::social isolation     0.4940    0.7384    0.5920       730
+                stressors::financial     0.2566    0.7919    0.3876       197
+                    stressors::study     0.3524    0.9091    0.5079       264
+                     stressors::work     0.3883    0.8760    0.5381       258
+                   stressors::health     0.6914    0.6592    0.6749      1159
+                    stressors::grief     0.1744    0.2143    0.1923        70
+                    stressors::abuse     0.2053    0.7529    0.3227       174
+                    stressors::other     0.0000    0.0000    0.0000        49
+              relationships::partner     0.3162    0.8428    0.4599       299
+               relationships::family     0.5792    0.8263    0.6811       668
+               relationships::friend     0.4579    0.8607    0.5977       524
+                 relationships::peer     0.1778    0.2623    0.2119        61
+            relationships::workplace     0.2500    0.6377    0.3592        69
+            relationships::community     0.0000    0.0000    0.0000        26
+                relationships::other     0.3169    0.6679    0.4299       530
+                emotions::loneliness     0.3882    0.7536    0.5124       548
+                     emotions::guilt     0.1672    0.7073    0.2705       205
+                     emotions::shame     0.3505    0.7530    0.4783       506
+                   emotions::sadness     0.3458    0.7041    0.4638       605
+                   emotions::anxiety     0.2917    0.6617    0.4049       470
+                     emotions::anger     0.2215    0.6646    0.3323       328
+              emotions::hopelessness     0.6345    0.6149    0.6245      1101
+                     emotions::other     0.1278    0.2548    0.1702       157
+           responses::advice seeking     0.4653    0.6845    0.5540       656
+responses::emotional support seeking     0.2069    0.6592    0.3149       355
+        responses::professional help     0.3618    0.8798    0.5127       366
+               responses::withdrawal     0.3175    0.6903    0.4350       465
+          responses::positive coping     0.1375    0.2587    0.1796       143
+
+                           micro avg     0.3671    0.7114    0.4843     11633
+                           macro avg     0.3114    0.6352    0.4057     11633
+                        weighted avg     0.4150    0.7114    0.5055     11633
+                         samples avg     0.3204    0.5724    0.3801     11633
+
+
+config.json:   0%|          | 0.00/481 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/25.0 [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/899k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/456k [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/1.36M [00:00<?, ?B/s]
+RoBERTa: 0/2462 development posts exceed 512 tokens.
+
+RoBERTa | fold 1/5
+
+model.safetensors: reconstructing file:   0%|          |  0.00B /  499MB            
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] RobertaForSequenceClassification LOAD REPORT from: FacebookAI/roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 0.9918
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 80 %, 3625 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8123
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 75 %, 3661 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.7453
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 77 %, 3661 MiB, 97887 MiB
+Validation macro F1: 0.468
+
+RoBERTa | fold 2/5
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] RobertaForSequenceClassification LOAD REPORT from: FacebookAI/roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 0.9821
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 79 %, 3655 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.7999
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 76 %, 3655 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.7320
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 79 %, 3655 MiB, 97887 MiB
+Validation macro F1: 0.495
+
+RoBERTa | fold 3/5
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] RobertaForSequenceClassification LOAD REPORT from: FacebookAI/roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 0.9709
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 77 %, 3627 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.7857
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 77 %, 3627 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.7203
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 82 %, 3629 MiB, 97887 MiB
+Validation macro F1: 0.475
+
+RoBERTa | fold 4/5
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] RobertaForSequenceClassification LOAD REPORT from: FacebookAI/roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 0.9854
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 74 %, 3639 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8062
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 80 %, 3639 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.7359
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 74 %, 3641 MiB, 97887 MiB
+Validation macro F1: 0.485
+
+RoBERTa | fold 5/5
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] RobertaForSequenceClassification LOAD REPORT from: FacebookAI/roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 0.9836
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 74 %, 3665 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.7995
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 70 %, 3665 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.7283
+PyTorch VRAM allocated: 1.46 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 75 %, 3665 MiB, 97887 MiB
+Validation macro F1: 0.469
+
+Classification report — results/transformers/RoBERTa/development_oof
+                                      precision    recall  f1-score   support
+
+          stressors::family conflict     0.4525    0.9190    0.6064       321
+       stressors::breakup or romance     0.5815    0.8784    0.6998       329
+         stressors::social isolation     0.6038    0.8205    0.6957       730
+                stressors::financial     0.3105    0.8274    0.4515       197
+                    stressors::study     0.4873    0.9470    0.6435       264
+                     stressors::work     0.5319    0.9380    0.6788       258
+                   stressors::health     0.7487    0.7196    0.7338      1159
+                    stressors::grief     0.1958    0.4000    0.2629        70
+                    stressors::abuse     0.2545    0.8046    0.3867       174
+                    stressors::other     0.5000    0.0204    0.0392        49
+              relationships::partner     0.5729    0.9465    0.7137       299
+               relationships::family     0.7300    0.9147    0.8120       668
+               relationships::friend     0.5172    0.9198    0.6621       524
+                 relationships::peer     0.2252    0.4098    0.2907        61
+            relationships::workplace     0.3027    0.8116    0.4409        69
+            relationships::community     0.0000    0.0000    0.0000        26
+                relationships::other     0.3920    0.7434    0.5134       530
+                emotions::loneliness     0.4480    0.8339    0.5829       548
+                     emotions::guilt     0.1768    0.6829    0.2808       205
+                     emotions::shame     0.3809    0.7490    0.5050       506
+                   emotions::sadness     0.3621    0.6595    0.4675       605
+                   emotions::anxiety     0.3153    0.7064    0.4360       470
+                     emotions::anger     0.2468    0.7012    0.3651       328
+              emotions::hopelessness     0.6831    0.6558    0.6691      1101
+                     emotions::other     0.1106    0.3248    0.1650       157
+           responses::advice seeking     0.4519    0.7439    0.5622       656
+responses::emotional support seeking     0.2224    0.7437    0.3424       355
+        responses::professional help     0.4831    0.9399    0.6382       366
+               responses::withdrawal     0.3190    0.7204    0.4422       465
+          responses::positive coping     0.1425    0.3636    0.2047       143
+
+                           micro avg     0.4269    0.7638    0.5477     11633
+                           macro avg     0.3916    0.6949    0.4764     11633
+                        weighted avg     0.4848    0.7638    0.5750     11633
+                         samples avg     0.3800    0.6389    0.4514     11633
+
+
+config.json:   0%|          | 0.00/483 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/48.0 [00:00<?, ?B/s]
+vocab.txt:   0%|          | 0.00/232k [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/466k [00:00<?, ?B/s]
+DistilBERT: 0/2462 development posts exceed 512 tokens.
+
+DistilBERT | fold 1/5
+
+model.safetensors: reconstructing file:   0%|          |  0.00B /  268MB            
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0079
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2321 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8853
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 71 %, 2323 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8245
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 65 %, 2323 MiB, 97887 MiB
+Validation macro F1: 0.412
+
+DistilBERT | fold 2/5
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0109
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2329 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8959
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2329 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8319
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2329 MiB, 97887 MiB
+Validation macro F1: 0.428
+
+DistilBERT | fold 3/5
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0038
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.49 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 70 %, 2337 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8952
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.49 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2337 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8381
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.49 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 72 %, 2339 MiB, 97887 MiB
+Validation macro F1: 0.382
+
+DistilBERT | fold 4/5
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0112
+PyTorch VRAM allocated: 0.81 GiB; peak: 1.49 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 68 %, 2335 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.9017
+PyTorch VRAM allocated: 0.81 GiB; peak: 1.49 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2335 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8433
+PyTorch VRAM allocated: 0.81 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 70 %, 2337 MiB, 97887 MiB
+Validation macro F1: 0.386
+
+DistilBERT | fold 5/5
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0132
+PyTorch VRAM allocated: 0.81 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 70 %, 2323 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.9147
+PyTorch VRAM allocated: 0.81 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 68 %, 2323 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8515
+PyTorch VRAM allocated: 0.81 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2323 MiB, 97887 MiB
+Validation macro F1: 0.392
+
+Classification report — results/transformers/DistilBERT/development_oof
+                                      precision    recall  f1-score   support
+
+          stressors::family conflict     0.3435    0.8754    0.4934       321
+       stressors::breakup or romance     0.3555    0.8116    0.4944       329
+         stressors::social isolation     0.4533    0.7110    0.5536       730
+                stressors::financial     0.2611    0.7766    0.3908       197
+                    stressors::study     0.3492    0.8902    0.5016       264
+                     stressors::work     0.3963    0.9031    0.5508       258
+                   stressors::health     0.7149    0.7334    0.7240      1159
+                    stressors::grief     0.1795    0.1000    0.1284        70
+                    stressors::abuse     0.2017    0.6897    0.3121       174
+                    stressors::other     0.0000    0.0000    0.0000        49
+              relationships::partner     0.3415    0.8428    0.4860       299
+               relationships::family     0.6418    0.8772    0.7413       668
+               relationships::friend     0.4596    0.8569    0.5983       524
+                 relationships::peer     0.2222    0.0328    0.0571        61
+            relationships::workplace     0.3704    0.4348    0.4000        69
+            relationships::community     0.0000    0.0000    0.0000        26
+                relationships::other     0.3279    0.6434    0.4344       530
+                emotions::loneliness     0.3629    0.7609    0.4915       548
+                     emotions::guilt     0.1621    0.6390    0.2586       205
+                     emotions::shame     0.3355    0.7036    0.4544       506
+                   emotions::sadness     0.3562    0.6512    0.4605       605
+                   emotions::anxiety     0.2822    0.6574    0.3949       470
+                     emotions::anger     0.2243    0.6799    0.3374       328
+              emotions::hopelessness     0.6443    0.6530    0.6486      1101
+                     emotions::other     0.1515    0.2229    0.1804       157
+           responses::advice seeking     0.4317    0.6982    0.5335       656
+responses::emotional support seeking     0.1805    0.5211    0.2681       355
+        responses::professional help     0.3887    0.8497    0.5334       366
+               responses::withdrawal     0.2776    0.6817    0.3945       465
+          responses::positive coping     0.1783    0.1958    0.1867       143
+
+                           micro avg     0.3750    0.7056    0.4897     11633
+                           macro avg     0.3198    0.6031    0.4003     11633
+                        weighted avg     0.4183    0.7056    0.5084     11633
+                         samples avg     0.3165    0.5597    0.3712     11633
+
+
+            f1_macro_mean  f1_macro_std  f1_micro_mean  f1_micro_std
+model                                                               
+RoBERTa          0.478243      0.011518       0.547786      0.008665
+BERT             0.405857      0.026541       0.484924      0.021314
+DistilBERT       0.400000      0.019162       0.489712      0.012889
+Model selected before viewing test results: RoBERTa
+
+
+Final development fit: BERT
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+[transformers] BertForSequenceClassification LOAD REPORT from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 1.0177
+PyTorch VRAM allocated: 1.30 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 75 %, 3499 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8684
+PyTorch VRAM allocated: 1.30 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 76 %, 3499 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.7920
+PyTorch VRAM allocated: 1.30 GiB; peak: 2.55 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 76 %, 3499 MiB, 97887 MiB
+
+Classification report — results/transformers/BERT/test
+                                      precision    recall  f1-score   support
+
+          stressors::family conflict     0.3324    0.9286    0.4895       126
+       stressors::breakup or romance     0.4167    0.9060    0.5708       149
+         stressors::social isolation     0.5263    0.7622    0.6227       328
+                stressors::financial     0.3059    0.8478    0.4496        92
+                    stressors::study     0.3887    0.9402    0.5500       117
+                     stressors::work     0.4491    0.9084    0.6010       131
+                   stressors::health     0.7804    0.6971    0.7364       515
+                    stressors::grief     0.2222    0.3784    0.2800        37
+                    stressors::abuse     0.2007    0.7973    0.3207        74
+                    stressors::other     0.0000    0.0000    0.0000        22
+              relationships::partner     0.3886    0.9416    0.5501       137
+               relationships::family     0.6146    0.9173    0.7360       266
+               relationships::friend     0.5116    0.9754    0.6712       203
+                 relationships::peer     0.2000    0.4800    0.2824        25
+            relationships::workplace     0.3030    0.6977    0.4225        43
+            relationships::community     0.0000    0.0000    0.0000         9
+                relationships::other     0.3263    0.6985    0.4448       199
+                emotions::loneliness     0.3634    0.7412    0.4877       228
+                     emotions::guilt     0.1508    0.6786    0.2468        84
+                     emotions::shame     0.4314    0.7900    0.5581       219
+                   emotions::sadness     0.3480    0.5907    0.4380       281
+                   emotions::anxiety     0.3009    0.6766    0.4165       201
+                     emotions::anger     0.2458    0.6377    0.3548       138
+              emotions::hopelessness     0.6645    0.6334    0.6486       491
+                     emotions::other     0.1975    0.2388    0.2162        67
+           responses::advice seeking     0.4159    0.7094    0.5244       265
+responses::emotional support seeking     0.2064    0.6599    0.3144       147
+        responses::professional help     0.4347    0.9286    0.5921       154
+               responses::withdrawal     0.3248    0.6573    0.4348       213
+          responses::positive coping     0.1204    0.2167    0.1548        60
+
+                           micro avg     0.3950    0.7349    0.5138      5021
+                           macro avg     0.3390    0.6678    0.4372      5021
+                        weighted avg     0.4468    0.7349    0.5360      5021
+                         samples avg     0.3556    0.5992    0.4149      5021
+
+
+Final development fit: RoBERTa
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+[transformers] RobertaForSequenceClassification LOAD REPORT from: FacebookAI/roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 0.9494
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.75 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 76 %, 3629 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.7630
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 80 %, 3629 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.6946
+PyTorch VRAM allocated: 1.47 GiB; peak: 2.76 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 70 %, 3629 MiB, 97887 MiB
+
+Classification report — results/transformers/RoBERTa/test
+                                      precision    recall  f1-score   support
+
+          stressors::family conflict     0.4651    0.9524    0.6250       126
+       stressors::breakup or romance     0.6018    0.9128    0.7253       149
+         stressors::social isolation     0.6659    0.8567    0.7493       328
+                stressors::financial     0.3824    0.8478    0.5270        92
+                    stressors::study     0.5567    0.9658    0.7063       117
+                     stressors::work     0.6114    0.9008    0.7284       131
+                   stressors::health     0.8009    0.7262    0.7617       515
+                    stressors::grief     0.2444    0.5946    0.3465        37
+                    stressors::abuse     0.2851    0.8514    0.4271        74
+                    stressors::other     0.0000    0.0000    0.0000        22
+              relationships::partner     0.6408    0.9635    0.7697       137
+               relationships::family     0.7523    0.9248    0.8297       266
+               relationships::friend     0.5103    0.9803    0.6712       203
+                 relationships::peer     0.2778    0.6000    0.3797        25
+            relationships::workplace     0.4082    0.9302    0.5674        43
+            relationships::community     0.0000    0.0000    0.0000         9
+                relationships::other     0.3903    0.7688    0.5178       199
+                emotions::loneliness     0.4655    0.9167    0.6174       228
+                     emotions::guilt     0.1788    0.7024    0.2850        84
+                     emotions::shame     0.4080    0.7900    0.5381       219
+                   emotions::sadness     0.3839    0.6940    0.4943       281
+                   emotions::anxiety     0.3164    0.6517    0.4260       201
+                     emotions::anger     0.2853    0.7609    0.4150       138
+              emotions::hopelessness     0.6888    0.6538    0.6708       491
+                     emotions::other     0.1387    0.2836    0.1863        67
+           responses::advice seeking     0.4556    0.7358    0.5628       265
+responses::emotional support seeking     0.2468    0.7891    0.3760       147
+        responses::professional help     0.5054    0.9091    0.6497       154
+               responses::withdrawal     0.3505    0.7042    0.4680       213
+          responses::positive coping     0.1420    0.3833    0.2072        60
+
+                           micro avg     0.4559    0.7819    0.5760      5021
+                           macro avg     0.4053    0.7250    0.5076      5021
+                        weighted avg     0.5119    0.7819    0.6011      5021
+                         samples avg     0.4169    0.6635    0.4865      5021
+
+
+Final development fit: DistilBERT
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+
+Epoch 1/3 | training loss 0.9955
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 68 %, 2323 MiB, 97887 MiB
+Epoch 2/3 | training loss 0.8745
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2323 MiB, 97887 MiB
+Epoch 3/3 | training loss 0.8151
+PyTorch VRAM allocated: 0.82 GiB; peak: 1.50 GiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 69 %, 2323 MiB, 97887 MiB
+
+Classification report — results/transformers/DistilBERT/test
+                                      precision    recall  f1-score   support
+
+          stressors::family conflict     0.3810    0.9524    0.5442       126
+       stressors::breakup or romance     0.4092    0.8322    0.5487       149
+         stressors::social isolation     0.5022    0.6860    0.5799       328
+                stressors::financial     0.2699    0.8478    0.4094        92
+                    stressors::study     0.4678    0.9316    0.6229       117
+                     stressors::work     0.5212    0.9389    0.6703       131
+                   stressors::health     0.7470    0.7165    0.7314       515
+                    stressors::grief     0.6667    0.0541    0.1000        37
+                    stressors::abuse     0.2031    0.7027    0.3152        74
+                    stressors::other     0.0000    0.0000    0.0000        22
+              relationships::partner     0.4604    0.8905    0.6070       137
+               relationships::family     0.6526    0.9323    0.7678       266
+               relationships::friend     0.4610    0.9310    0.6166       203
+                 relationships::peer     0.2128    0.4000    0.2778        25
+            relationships::workplace     0.4085    0.6744    0.5088        43
+            relationships::community     0.0000    0.0000    0.0000         9
+                relationships::other     0.2678    0.6432    0.3781       199
+                emotions::loneliness     0.3471    0.7018    0.4644       228
+                     emotions::guilt     0.1383    0.5714    0.2227        84
+                     emotions::shame     0.3333    0.6986    0.4513       219
+                   emotions::sadness     0.3591    0.6121    0.4526       281
+                   emotions::anxiety     0.2743    0.7015    0.3944       201
+                     emotions::anger     0.1856    0.6159    0.2852       138
+              emotions::hopelessness     0.6519    0.5682    0.6072       491
+                     emotions::other     0.1481    0.0597    0.0851        67
+           responses::advice seeking     0.3461    0.7170    0.4668       265
+responses::emotional support seeking     0.2027    0.6190    0.3054       147
+        responses::professional help     0.3898    0.8961    0.5433       154
+               responses::withdrawal     0.3109    0.6291    0.4161       213
+          responses::positive coping     0.1562    0.1667    0.1613        60
+
+                           micro avg     0.3820    0.7036    0.4952      5021
+                           macro avg     0.3492    0.6230    0.4178      5021
+                        weighted avg     0.4351    0.7036    0.5144      5021
+                         samples avg     0.2981    0.5537    0.3634      5021
+
+
+            precision_macro  recall_macro  f1_macro  f1_micro  hamming_loss  \
+model                                                                         
+BERT               0.339034      0.667841  0.437165  0.513820      0.220214   
+RoBERTa            0.405293      0.725021  0.507624  0.575955      0.182308   
+DistilBERT         0.349151      0.623030  0.417802  0.495199      0.227152   
+
+            exact_match_accuracy  
+model                             
+BERT                    0.035951  
+RoBERTa                 0.044465  
+DistilBERT              0.035951  
+<Figure size 800x300 with 1 Axes>

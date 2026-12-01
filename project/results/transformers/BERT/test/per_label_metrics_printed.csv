@@ -1,0 +1,31 @@
+label,precision,recall,f1,support
+stressors::family conflict,0.5021,0.9286,0.6518,126
+stressors::breakup or romance,0.6505,0.8121,0.7224,149
+stressors::social isolation,0.7184,0.8323,0.7712,328
+stressors::financial,0.5411,0.8587,0.6639,92
+stressors::study,0.6325,0.8974,0.742,117
+stressors::work,0.7048,0.8931,0.7879,131
+stressors::health,0.8061,0.7184,0.7598,515
+stressors::grief,0.3208,0.4595,0.3778,37
+stressors::abuse,0.4198,0.7432,0.5366,74
+stressors::other,0.05,0.0455,0.0476,22
+relationships::partner,0.7111,0.9343,0.8076,137
+relationships::family,0.8527,0.9361,0.8925,266
+relationships::friend,0.6961,0.9704,0.8107,203
+relationships::peer,0.25,0.4,0.3077,25
+relationships::workplace,0.4638,0.7442,0.5714,43
+relationships::community,0.3333,0.1111,0.1667,9
+relationships::other,0.4212,0.7387,0.5365,199
+emotions::loneliness,0.5988,0.9035,0.7203,228
+emotions::guilt,0.3455,0.7857,0.48,84
+emotions::shame,0.51,0.8128,0.6268,219
+emotions::sadness,0.4478,0.6868,0.5421,281
+emotions::anxiety,0.5226,0.806,0.6341,201
+emotions::anger,0.3984,0.7246,0.5141,138
+emotions::hopelessness,0.6885,0.7291,0.7082,491
+emotions::other,0.2517,0.5373,0.3429,67
+responses::advice seeking,0.4867,0.7623,0.5941,265
+responses::emotional support seeking,0.3199,0.7007,0.4392,147
+responses::professional help,0.5852,0.8701,0.6997,154
+responses::withdrawal,0.3973,0.6808,0.5017,213
+responses::positive coping,0.1869,0.3333,0.2395,60

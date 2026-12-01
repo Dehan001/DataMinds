@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+     partner     1.0000    0.9744    0.9870        39
+      family     1.0000    1.0000    1.0000        85
+      friend     1.0000    0.9825    0.9912        57
+        peer     1.0000    1.0000    1.0000         7
+   workplace     1.0000    1.0000    1.0000         5
+   community     1.0000    1.0000    1.0000         3
+       other     0.0000    0.0000    0.0000        56
+
+   micro avg     1.0000    0.7698    0.8700       252
+   macro avg     0.8571    0.8510    0.8540       252
+weighted avg     0.7778    0.7698    0.7738       252
+ samples avg     0.4933    0.4622    0.4729       252

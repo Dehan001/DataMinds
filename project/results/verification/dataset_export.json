@@ -1,0 +1,23 @@
+{
+  "workbook": "data/processed&annotations/final_dataset.xlsx",
+  "worksheet": "ground_truth",
+  "workbook_sha256": "24712f6534ba5c47781f5f7e932275f17a4fef464509b265d4709c8d6dde3842",
+  "modeling_csv_sha256": "5ea9dd768b5e0d56adad0a87fea9d861dd28854b8bfd27f9e62eb312b5ea0d60",
+  "source_rows": 3522,
+  "columns": [
+    "post_id",
+    "orig_row_id",
+    "split",
+    "text_clean",
+    "belong",
+    "burden",
+    "group",
+    "stressors",
+    "relationships",
+    "emotions",
+    "responses"
+  ],
+  "historically_review_flagged_rows_retained": 508,
+  "label_changes": 0,
+  "review_filter_applied": false
+}

@@ -1,0 +1,37 @@
+precision    recall  f1-score   support
+
+          stressors::family conflict     0.5451    0.9221    0.6852       321
+       stressors::breakup or romance     0.6713    0.8754    0.7599       329
+         stressors::social isolation     0.7253    0.8753    0.7933       730
+                stressors::financial     0.6079    0.8579    0.7116       197
+                    stressors::study     0.6495    0.9053    0.7563       264
+                     stressors::work     0.6785    0.8915    0.7705       258
+                   stressors::health     0.7816    0.7317    0.7558      1159
+                    stressors::grief     0.3622    0.6571    0.4670        70
+                    stressors::abuse     0.3894    0.7586    0.5146       174
+                    stressors::other     0.0333    0.0204    0.0253        49
+              relationships::partner     0.7179    0.9365    0.8128       299
+               relationships::family     0.8868    0.9386    0.9120       668
+               relationships::friend     0.7210    0.9618    0.8242       524
+                 relationships::peer     0.3119    0.5574    0.4000        61
+            relationships::workplace     0.3824    0.7536    0.5073        69
+            relationships::community     0.2500    0.0769    0.1176        26
+                relationships::other     0.5153    0.7604    0.6143       530
+                emotions::loneliness     0.6152    0.9015    0.7313       548
+                     emotions::guilt     0.3524    0.7512    0.4798       205
+                     emotions::shame     0.4852    0.8123    0.6075       506
+                   emotions::sadness     0.4470    0.7322    0.5551       605
+                   emotions::anxiety     0.5867    0.9000    0.7103       470
+                     emotions::anger     0.4072    0.7896    0.5373       328
+              emotions::hopelessness     0.7098    0.7466    0.7278      1101
+                     emotions::other     0.2057    0.5032    0.2921       157
+           responses::advice seeking     0.5778    0.8323    0.6821       656
+responses::emotional support seeking     0.4093    0.8648    0.5557       355
+        responses::professional help     0.6482    0.8962    0.7523       366
+               responses::withdrawal     0.3843    0.7462    0.5073       465
+          responses::positive coping     0.2527    0.4895    0.3333       143
+
+                           micro avg     0.5704    0.8143    0.6709     11633
+                           macro avg     0.5104    0.7482    0.5967     11633
+                        weighted avg     0.6041    0.8143    0.6845     11633
+                         samples avg     0.5435    0.7318    0.6000     11633

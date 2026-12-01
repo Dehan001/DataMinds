@@ -1,0 +1,23 @@
+1. The selected traditional notebook chooses LogisticRegression by development macro F1: 0.4639 +/- 0.0107 over 30 targets. Its test macro F1 is 0.4869 and micro F1 is 0.6184.
+
+2. The selected ten-epoch transformer run chooses RoBERTa by development macro F1: 0.5970 +/- 0.0105. Its test macro F1 is 0.6319 and micro F1 is 0.6985.
+
+3. The primary nine-model comparison uses the 30 target names recorded in both newly supplied notebooks. No denominator conversion or historical score substitution is used.
+
+4. RoBERTa has the highest recorded test macro and micro F1 among these nine models. The combined ranking is descriptive; each source notebook selected its candidate using its own development scores.
+
+5. SGDLogistic has a slightly higher test macro F1 than LogisticRegression in the selected baseline notebook, while LogisticRegression has higher development macro F1. Test inspection does not replace the stated development selection rule.
+
+6. RoBERTa exact-match accuracy is 8.42%; high tag-level F1 does not imply that complete post-level sets are usually recovered.
+
+7. RoBERTa's weakest printed tag is relationships::community, with F1=0.0000 on 9 positive test posts. Aggregate performance masks rare-label weaknesses.
+
+8. The master codebook contains 31 tags; both selected modeling runs omit the entirely unobserved responses::other target. Agreement and RQ1 retain the declared 31-tag taxonomy, while the primary model comparison has 30 outputs.
+
+9. Papermill records 29.23 minutes for the selected traditional notebook and 359.70 minutes for the transformer notebook. These are whole-notebook times on different execution configurations, including setup and reporting overhead.
+
+10. Partition sizes and all printed tag supports match the current project for both supplied runs. Their row predictions, source-data hashes and original folds are absent. The twelve historical prediction tables are separately recomputed and are not presented as the predictions behind the newly supplied scores.
+
+11. All scores measure agreement with the supplied references. The workbook retains historical review flags; these scores do not establish independent human adjudication, clinical validity or causal effects.
+
+12. The supplied notebooks contain completed output and their original execution counts. Training is not repeated during display. Prompted-model benchmarking and demographic analyses retain their separately documented availability limits.

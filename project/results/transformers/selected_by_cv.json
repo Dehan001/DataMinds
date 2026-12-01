@@ -1,0 +1,5 @@
+{
+  "model": "RoBERTa",
+  "metric": "mean development macro F1 over 30 run targets",
+  "source": "supplied completed notebook"
+}

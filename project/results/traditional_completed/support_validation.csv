@@ -1,0 +1,13 @@
+model,partition,label_names_match,positive_support_matches,row_predictions_available
+LogisticRegression,development_oof,True,True,False
+LinearSVM,development_oof,True,True,False
+MultinomialNB,development_oof,True,True,False
+RandomForest,development_oof,True,True,False
+SGDLogistic,development_oof,True,True,False
+XGBoost,development_oof,True,True,False
+LogisticRegression,test,True,True,False
+LinearSVM,test,True,True,False
+MultinomialNB,test,True,True,False
+RandomForest,test,True,True,False
+SGDLogistic,test,True,True,False
+XGBoost,test,True,True,False

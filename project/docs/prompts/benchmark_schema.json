@@ -1,0 +1,83 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "stressors",
+    "relationships",
+    "emotions",
+    "responses"
+  ],
+  "properties": {
+    "stressors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "family conflict",
+          "breakup or romance",
+          "social isolation",
+          "financial",
+          "study",
+          "work",
+          "health",
+          "grief",
+          "abuse",
+          "other"
+        ]
+      },
+      "uniqueItems": true,
+      "maxItems": 10
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "partner",
+          "family",
+          "friend",
+          "peer",
+          "workplace",
+          "community",
+          "other"
+        ]
+      },
+      "uniqueItems": true,
+      "maxItems": 7
+    },
+    "emotions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "loneliness",
+          "guilt",
+          "shame",
+          "sadness",
+          "anxiety",
+          "anger",
+          "hopelessness",
+          "other"
+        ]
+      },
+      "uniqueItems": true,
+      "maxItems": 8
+    },
+    "responses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "advice seeking",
+          "emotional support seeking",
+          "professional help",
+          "withdrawal",
+          "positive coping",
+          "other"
+        ]
+      },
+      "uniqueItems": true,
+      "maxItems": 6
+    }
+  }
+}

@@ -1,0 +1,10 @@
+model,family,trained_targets,cv_macro_f1_30,cv_macro_f1_sd_30,test_macro_f1_30,test_micro_f1,test_exact_match,evidence
+RoBERTa,Transformer,30,0.59696,0.010457,0.631895,0.698482,0.084201,Latest completed notebook output; predictions absent
+BERT,Transformer,30,0.540553,0.017105,0.573224,0.645384,0.078524,Latest completed notebook output; predictions absent
+DistilBERT,Transformer,30,0.527485,0.014253,0.533033,0.617706,0.054872,Latest completed notebook output; predictions absent
+LogisticRegression,Traditional,30,0.463888,0.010672,0.4869,0.618355,0.064333,Latest completed notebook output; predictions absent
+SGDLogistic,Traditional,30,0.452185,0.00932,0.487056,0.627513,0.061495,Latest completed notebook output; predictions absent
+XGBoost,Traditional,30,0.428218,0.009063,0.437816,0.618354,0.081362,Latest completed notebook output; predictions absent
+LinearSVM,Traditional,30,0.423974,0.007291,0.453163,0.612727,0.072848,Latest completed notebook output; predictions absent
+RandomForest,Traditional,30,0.147175,0.008606,0.149556,0.368845,0.052034,Latest completed notebook output; predictions absent
+MultinomialNB,Traditional,30,0.047401,0.001714,0.046511,0.225518,0.041627,Latest completed notebook output; predictions absent

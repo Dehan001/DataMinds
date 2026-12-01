@@ -1,0 +1,32 @@
+field,label,precision,recall,f1,support
+stressors,family conflict,1.0,1.0,1.0,40
+stressors,breakup or romance,1.0,1.0,1.0,42
+stressors,social isolation,0.9861111111111112,1.0,0.993006993006993,71
+stressors,financial,1.0,1.0,1.0,14
+stressors,study,1.0,1.0,1.0,38
+stressors,work,1.0,1.0,1.0,27
+stressors,health,1.0,1.0,1.0,141
+stressors,grief,1.0,1.0,1.0,12
+stressors,abuse,1.0,1.0,1.0,24
+stressors,other,0.0,0.0,0.0,0
+relationships,partner,1.0,1.0,1.0,39
+relationships,family,1.0,1.0,1.0,85
+relationships,friend,1.0,1.0,1.0,57
+relationships,peer,1.0,1.0,1.0,7
+relationships,workplace,1.0,1.0,1.0,5
+relationships,community,1.0,1.0,1.0,3
+relationships,other,0.0,0.0,0.0,0
+emotions,loneliness,1.0,1.0,1.0,53
+emotions,guilt,1.0,0.9090909090909091,0.9523809523809523,33
+emotions,shame,1.0,0.8985507246376812,0.9465648854961832,69
+emotions,sadness,1.0,0.987012987012987,0.9934640522875817,77
+emotions,anxiety,1.0,1.0,1.0,48
+emotions,anger,1.0,0.9818181818181818,0.9908256880733946,55
+emotions,hopelessness,1.0,0.9920634920634921,0.9960159362549801,126
+emotions,other,0.0,0.0,0.0,0
+responses,advice seeking,0.9885057471264368,1.0,0.9942196531791907,86
+responses,emotional support seeking,1.0,0.9743589743589743,0.987012987012987,39
+responses,professional help,1.0,1.0,1.0,40
+responses,withdrawal,1.0,0.9649122807017544,0.9821428571428571,57
+responses,positive coping,1.0,0.8846153846153846,0.9387755102040817,26
+responses,other,0.0,0.0,0.0,0

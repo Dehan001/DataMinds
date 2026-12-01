@@ -1,88 +1,16 @@
-# Dataset instructions
+# Dataset and annotation provenance
 
-Dataset bytes are not included in this package. Keep your approved local
-files in the folders below; their contents are ignored by Git.
+The source is `processed&annotations/final_dataset.xlsx`. Its `ground_truth` worksheet contains 3,522 rows; independent human worksheets contain 300 posts each. The `agreement_version` worksheet is a separate reference version and must not be described as an independently adjudicated gold standard without supporting documentation.
 
-| Folder | What it means |
+`processed/final_dataset.csv` exports the exact 11 modeling columns: post_id, orig_row_id, split, text_clean, belong, burden, group, stressors, relationships, emotions, responses. It preserves supplied text and labels. `scripts/prepare_dataset.py` recreates this export and records source hashes and historical review-flag counts. The shared loader removes three consistent duplicate texts, retaining test copies when duplicates cross partitions.
+
+| Field | Purpose |
 | --- | --- |
-| `raw/` | Original source exports; preserve as provenance |
-| `annotations/` | Intermediate annotation and label exports |
-| `processed/` | The chosen modeling dataset, normally `easy_dataset.csv` |
-| `splits/` | Existing train/validation/test files kept for provenance |
+| text_clean | Sole text-classification input |
+| Four tag families | Reference targets; multiple tags separated by semicolons |
+| belong, burden, group | Original TBe/PBu metadata for subgroup analysis and fold balancing |
+| post_id, orig_row_id, split | Alignment, provenance, and original partitions |
 
-## Expected columns
+The codebook declares 31 tags (10/7/8/6). `not stated`, an empty completed field, and explicit absence markers encode no selected tag; they are not additional labels. Unavailable annotation must be distinguished by the selected blank-cell policy. Unknown tags and conflicting duplicate annotations raise errors.
 
-The shared helper selects columns by name, so their order does not matter.
-It normalizes whitespace/case in column names and rejects duplicate names.
-
-| Column | Expected content | Role |
-| --- | --- | --- |
-| `post_id` | A nonempty unique ID for each row | Identity; not a feature |
-| `orig_row_id` | Original row ID if available | Optional provenance; not a feature |
-| `split` | `train`, `val`, or `test` | Existing partition |
-| `text_clean` | Nonempty post text | The only model input |
-| `belong` | 0 or 1 | TBe metadata |
-| `burden` | 0 or 1 | PBu metadata |
-| `group` | `TBe only`, `PBu only`, `Both`, or `Neither` | Must agree with the two binary columns |
-| `stressors` | Zero or more declared tags, separated by semicolons | Target annotations |
-| `relationships` | Same format | Target annotations |
-| `emotions` | Same format | Target annotations |
-| `responses` | Same format | Target annotations |
-
-`orig_row_id` is optional for older exports and is left missing when absent.
-`validation` and `valid` in the split column are normalized to `val`.
-The group meanings are:
-
-| belong | burden | group |
-| --- | --- | --- |
-| 1 | 0 | TBe only |
-| 0 | 1 | PBu only |
-| 1 | 1 | Both |
-| 0 | 0 | Neither |
-
-## Exact vocabulary declared by the helper
-
-| Field | Count | Tags |
-| --- | --- | --- |
-| stressors | 10 | family conflict; breakup or romance; social isolation; financial; study; work; health; grief; abuse; other |
-| relationships | 7 | partner; family; friend; peer; workplace; community; other |
-| emotions | 8 | loneliness; guilt; shame; sadness; anxiety; anger; hopelessness; other |
-| responses | 6 | advice seeking; emotional support seeking; professional help; withdrawal; positive coping |
-
-These are 30 separate binary labels. For example, `stressors::other` and
-`emotions::other` are different labels even though their final word matches.
-Confirm this vocabulary against the dataset and current codebook before a
-real run. Unknown tags cause an error rather than being silently discarded.
-
-A blank annotation cell means **no tag in that family** in this loader.
-If a blank means “not annotated” in your file, resolve that distinction
-before using it for model training.
-
-## What preparation does
-
-The helper removes empty rows and empty text, normalizes Unicode and HTML
-escapes, and compresses repeated whitespace. It retains punctuation,
-negation, pronouns, and word order. It parses semicolon-separated tags and
-validates IDs, split names, metadata, and label spelling.
-
-Optional legacy review columns are used to exclude flagged records before
-those columns are dropped. If the columns are absent, that filter is not
-applied and the audit records this. Unrecognized or missing review-flag
-values are treated conservatively as flagged by the supplied helper.
-
-Duplicate detection compares the normalized, case-folded full text. Conflicting
-annotations for identical texts cause an error. For consistent duplicate
-texts, one copy is retained with the priority **test, then val, then train**.
-Repeated `post_id` values are rejected before this text-deduplication step.
-The loader does not detect every paraphrase or near-duplicate.
-
-After preparation, original `train` plus `val` form development; `test`
-remains separate. Actual row counts come from your file at run time. The
-notebook never reads the three files in `data/splits/` automatically.
-
-## Supported formats
-
-CSV and TSV are supported, as are `.xlsx`, `.xlsm`, `.xls`, and `.xlsb`.
-`openpyxl` is included for `.xlsx`/`.xlsm`. Install `xlrd` for `.xls` or
-`pyxlsb` for `.xlsb` only if you use those formats. Preserve the real
-extension and set `DATA_FILE` to the file you actually have.
+The original workbook contains 508 historically review-flagged rows. The primary 11-column export retains them to reproduce the supplied experiment. That export contains no review columns; it is not evidence of completed adjudication. The workbook preserves review metadata and evidence for inspection.

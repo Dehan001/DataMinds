@@ -1,0 +1,132 @@
+[
+  {
+    "path": "python/00_results_and_inferences.py",
+    "sha256": "4f031e8ef73569e25b80f3138c8ca8004ac317d0f5d119ecc926334071939ae3",
+    "lines": 51
+  },
+  {
+    "path": "python/01_human_annotation_agreement.py",
+    "sha256": "6637d6c81f2891bf4f565e3209bf6e87dfc78069817bae1e3461a9043a7bb2be",
+    "lines": 229
+  },
+  {
+    "path": "python/02_llm_human_annotation_agreement.py",
+    "sha256": "934ae32104c6e248e80dbe6ba14712d7c4971c3c7fd3d81c7c784d8986bc7a5e",
+    "lines": 278
+  },
+  {
+    "path": "python/03_exploratory_text_analysis.py",
+    "sha256": "2f7af8b14b51f9a0e8c52f6ee83117a65e3d6771e7da617f2bc6ca3866076695",
+    "lines": 221
+  },
+  {
+    "path": "python/04_text_preprocessing.py",
+    "sha256": "a9d90b668d77b797cdf7f92a2901eedc6f282cadf0b2904b99f7ebc6686c8a4c",
+    "lines": 828
+  },
+  {
+    "path": "python/05_traditional_text_classification.py",
+    "sha256": "29633909de8a760d6f9ce73f7b75b675521fe83642088fa580ae931e0125e1d3",
+    "lines": 302
+  },
+  {
+    "path": "python/06_transformer_text_classification.py",
+    "sha256": "f0eb1322f863a9b98ec9e1787ab2e7eb0d383d4ca9308aa101cf1c85109bf7e0",
+    "lines": 406
+  },
+  {
+    "path": "python/07_RQ1_Simplified_Codebook.py",
+    "sha256": "3a1d02ce040cadb08cef427bf7fb96993202e6732001bed0aa0abebdde2fb691",
+    "lines": 639
+  },
+  {
+    "path": "python/08_Dataminds_RQ3_analysis.py",
+    "sha256": "420e54a4851df23473219c57580407c25b4cad7719594595731c85adc0f2701a",
+    "lines": 1882
+  },
+  {
+    "path": "python/09_Dataminds_RQ4_analysis.py",
+    "sha256": "6a561b88314f4c0daaa96eb921a89d1c95c8a9985fce58617a48daf424055ad1",
+    "lines": 3026
+  },
+  {
+    "path": "src/mindminer_agreement.py",
+    "sha256": "f7ec8f7ff761bdb57b8c33d4669db469a9766dbf376512034d21428b18dcb17c",
+    "lines": 220
+  },
+  {
+    "path": "src/mindminer_codebook.py",
+    "sha256": "70f803b4422e7a1f0806af2e1d4acd35a0961193f0f05e9780b1a37eb089a184",
+    "lines": 96
+  },
+  {
+    "path": "src/mindminer_findings.py",
+    "sha256": "e1a9fe7555f1ab628975471b51d2f757777170f6a91f211446c8993c9db47965",
+    "lines": 34
+  },
+  {
+    "path": "src/mindminer_report_content.py",
+    "sha256": "6805ed9a8aee4c5f5ed98f328ed3a31ba561b7772cd4d581501223aa6c49b073",
+    "lines": 227
+  },
+  {
+    "path": "src/mindminer_text.py",
+    "sha256": "46085ff64922a98bb47b90496b672b7137e5183b8fed202c033069efe8c8f724",
+    "lines": 259
+  },
+  {
+    "path": "src/mindminer_transformer_results.py",
+    "sha256": "ea62b208519b8bd64c01df6642bb8c48e579ef36dc061033241252f3e7c85f55",
+    "lines": 393
+  },
+  {
+    "path": "src/mindminer_transformer_utils.py",
+    "sha256": "8efaaa81e43585f77cb002b49bc680c67c88a3dace2e5ca8dcec80e96a5c81f0",
+    "lines": 34
+  },
+  {
+    "path": "src/mindminer_utils.py",
+    "sha256": "c1fd71107b6bbe6b022a6ac59eca28dcddbd9470a6b4290002881ae028a9a841",
+    "lines": 340
+  },
+  {
+    "path": "scripts/annotate_posts.py",
+    "sha256": "714ffdf8db2a128e467383c28c10b2bbe00feac87f7df4c4cf52e9bfda24ec02",
+    "lines": 563
+  },
+  {
+    "path": "scripts/build_submission.py",
+    "sha256": "6a277106c1cc3ea7d2379b2d74e06198dd54949319ac6d6dccb59198ed0b1ca7",
+    "lines": 257
+  },
+  {
+    "path": "scripts/evaluate_ollama_llms.py",
+    "sha256": "e5a97c75c687ffc8f79d8e9f71a8a7eddcad4083d3b70e8239c29e78136b5f6d",
+    "lines": 272
+  },
+  {
+    "path": "scripts/execute_notebook.py",
+    "sha256": "20910ae1f2236fcf401820b109d37d28b5caf9a3a9c51a274f22ca908e14f99d",
+    "lines": 72
+  },
+  {
+    "path": "scripts/import_completed_model_runs.py",
+    "sha256": "8a6e0881862b33491658fb89a1dcb2e1ca79e8fe57a56409d554c56f9aafe88c",
+    "lines": 31
+  },
+  {
+    "path": "scripts/import_transformer_results.py",
+    "sha256": "d8b895e171e16b94f8fecaef0a8817418068f7c53b387a67de3489577119fac8",
+    "lines": 28
+  },
+  {
+    "path": "scripts/prepare_dataset.py",
+    "sha256": "c306f8f3a48b7a7756549390e92c6cdfb572189b17afbc39a4a1d1b2370ab653",
+    "lines": 40
+  },
+  {
+    "path": "scripts/show_results.py",
+    "sha256": "737602ce25973455c8539a813b6676034249f3e6ce5455f7993a38ea2b6d594f",
+    "lines": 143
+  }
+]

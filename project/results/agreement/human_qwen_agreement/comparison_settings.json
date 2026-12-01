@@ -1,0 +1,9 @@
+{
+  "human_references": [
+    "Annotator A",
+    "Annotator B",
+    "Annotator C"
+  ],
+  "qwen_prediction": "Qwen",
+  "row_slice": null
+}

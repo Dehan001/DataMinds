@@ -4,7 +4,8 @@
 Put this file beside your data folder and run it with your Anaconda Python.
 Reads data/*.csv; writes a separate new_labels.csv. Requires tqdm.
 Rerun the same command to resume; failed rows are retried automatically.
-Invalid model answers and connection errors retry until valid, or until Ctrl+C.
+Invalid answers and connection errors use at most five attempts per post by default.
+Use --max-attempts 0 for unbounded retries until valid or Ctrl+C.
 Review flags mean human judgment is needed; they do not invalidate the JSON.
 Missing text or an oversized input is flagged instead of retried forever.
 These are model annotations, not human gold labels.
@@ -457,7 +458,7 @@ def main():
     parser.add_argument("--limit", type=int, default=0, help="Process this many unfinished posts; 0 means all")
     parser.add_argument("--context", type=int, default=32768)
     parser.add_argument("--timeout", type=int, default=900, help="Seconds allowed per model request")
-    parser.add_argument("--max-attempts", type=int, default=5, help="Attempts per post; 0 means retry until valid (default)")
+    parser.add_argument("--max-attempts", type=int, default=5, help="Attempts per post (default 5); 0 retries until valid")
     args = parser.parse_args()
     if args.limit < 0 or args.context < 8192 or args.timeout < 1 or args.max_attempts < 0:
         parser.error("limit/max-attempts must be >=0; context >=8192; timeout >=1")

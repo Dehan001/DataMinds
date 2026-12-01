@@ -1,0 +1,6 @@
+-r requirements.txt
+spacy
+mlxtend
+networkx
+seaborn
+joblib

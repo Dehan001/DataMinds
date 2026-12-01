@@ -1,0 +1,2 @@
+model,n_posts,precision_macro,recall_macro,f1_macro,f1_micro,hamming_loss,exact_match_accuracy
+BERT,1057,0.493796,0.71189,0.573224,0.645384,0.135919,0.078524

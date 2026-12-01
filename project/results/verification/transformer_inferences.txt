@@ -1,0 +1,13 @@
+RoBERTa leads the three-transformer development comparison: macro F1 0.5970 +/- 0.0105. Its test macro F1 is 0.6319 and micro F1 is 0.6985, over the recorded 30 targets.
+
+The selected supplied run completes 15 development-fold fits and three final development fits, each for ten epochs (180 epoch logs). The three-epoch source is retained only as a separate historical run.
+
+Both latest selected notebooks use the same 30 target names. Their primary comparison uses the printed 30-target scores directly. Historical 31-target scores are separately labeled and are not substituted for this traditional run.
+
+RoBERTa exact-match accuracy is 8.42%. Strong aggregate F1 still coexists with frequent complete-set errors.
+
+RoBERTa's weakest printed tag is relationships::community (F1=0.0000, support=9). Rare-tag support and per-tag errors remain important even for the strongest model.
+
+The run output names a Tesla T4 and reports bfloat16. Printed PyTorch peak allocated memory is retained. Papermill records total notebook and stage durations, which include loading and reporting overhead and do not provide isolated per-model training times.
+
+The primary summaries retain their six-decimal printed precision and per-label reports retain four decimals. Reported partition counts and all 30 tag supports match the project. Original prediction CSVs, source-data hashes and fold assignments were not supplied, so these are imported results rather than prediction-level recomputation.

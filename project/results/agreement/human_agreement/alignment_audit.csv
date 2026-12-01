@@ -1,7 +1,7 @@
-rater,rows,shared_ids,a_only_ids,b_only_ids
-Annotator A,300.0,,,
-Annotator B,300.0,,,
-Annotator C,300.0,,,
-Annotator A vs Annotator B,,300.0,0.0,0.0
-Annotator A vs Annotator C,,300.0,0.0,0.0
-Annotator B vs Annotator C,,300.0,0.0,0.0
+rater,worksheet,rows,shared_ids,a_only_ids,b_only_ids
+Annotator A,Pial_step1,300.0,,,
+Annotator B,Farhan_step1,300.0,,,
+Annotator C,Nasif_step1,300.0,,,
+Annotator A / Annotator B,,,300.0,0.0,0.0
+Annotator A / Annotator C,,,300.0,0.0,0.0
+Annotator B / Annotator C,,,300.0,0.0,0.0

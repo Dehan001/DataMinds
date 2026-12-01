@@ -1,0 +1,4 @@
+model,precision_macro,recall_macro,f1_macro,f1_micro,hamming_loss,exact_match_accuracy
+BERT,0.493796,0.71189,0.573224,0.645384,0.135919,0.078524
+RoBERTa,0.543822,0.772701,0.631895,0.698482,0.113371,0.084201
+DistilBERT,0.452588,0.672178,0.533033,0.617706,0.150205,0.054872

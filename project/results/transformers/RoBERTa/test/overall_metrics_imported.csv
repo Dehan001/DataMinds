@@ -1,0 +1,2 @@
+model,n_posts,precision_macro,recall_macro,f1_macro,f1_micro,hamming_loss,exact_match_accuracy
+RoBERTa,1057,0.543822,0.772701,0.631895,0.698482,0.113371,0.084201

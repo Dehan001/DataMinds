@@ -1,0 +1,269 @@
+{
+  "type": "object",
+  "properties": {
+    "stressors": {
+      "type": "object",
+      "properties": {
+        "family conflict": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "breakup or romance": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "social isolation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "financial": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "study": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "work": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "health": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "grief": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "abuse": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "other": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "family conflict",
+        "breakup or romance",
+        "social isolation",
+        "financial",
+        "study",
+        "work",
+        "health",
+        "grief",
+        "abuse",
+        "other"
+      ],
+      "additionalProperties": false
+    },
+    "relationships": {
+      "type": "object",
+      "properties": {
+        "partner": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "family": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "friend": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "peer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "workplace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "community": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "other": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "partner",
+        "family",
+        "friend",
+        "peer",
+        "workplace",
+        "community",
+        "other"
+      ],
+      "additionalProperties": false
+    },
+    "emotions": {
+      "type": "object",
+      "properties": {
+        "loneliness": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "guilt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "shame": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sadness": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "anxiety": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "anger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "hopelessness": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "other": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "loneliness",
+        "guilt",
+        "shame",
+        "sadness",
+        "anxiety",
+        "anger",
+        "hopelessness",
+        "other"
+      ],
+      "additionalProperties": false
+    },
+    "responses": {
+      "type": "object",
+      "properties": {
+        "advice seeking": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "emotional support seeking": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "professional help": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "withdrawal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "positive coping": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "other": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "advice seeking",
+        "emotional support seeking",
+        "professional help",
+        "withdrawal",
+        "positive coping",
+        "other"
+      ],
+      "additionalProperties": false
+    },
+    "needs_review": {
+      "type": "boolean"
+    },
+    "review_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "stressors",
+    "relationships",
+    "emotions",
+    "responses",
+    "needs_review",
+    "review_note"
+  ],
+  "additionalProperties": false
+}
